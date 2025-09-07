@@ -1,6 +1,6 @@
 # BitAxe Mining Dashboard for Home Assistant
 
-Welcome to the BitAxe Mining Dashboard project! The BitAxe open-source mining movement has revolutionized small-scale Bitcoin mining, making it accessible and fun. While the BitAxe hardware and firmware are fantastic, monitoring multiple miners can be challenging. This dashboard brings all your BitAxe miners and Satoshi Radio pool stats together in one clean, informative interface.
+Welcome to the BitAxe Mining Dashboard project! The BitAxe open-source mining movement has revolutionized small-scale Bitcoin mining, making it accessible and fun. While the BitAxe hardware and firmware are fantastic, monitoring multiple miners can be challenging. This dashboard brings all your BitAxe miners and Solo CK Pool "pool" stats together in one clean, informative interface.
 
 <img width="2303" alt="image" src="https://github.com/user-attachments/assets/4543b773-ac2b-4f9a-9dc0-836c81ff06b6">
 
@@ -19,7 +19,7 @@ Welcome to the BitAxe Mining Dashboard project! The BitAxe open-source mining mo
 - One or more BitAxe miners (Nerdaxe, Supra, Gamma, etc.)
 - Home Assistant installation
 - BitAxe miners must be on the same network as your Home Assistant server
-- Mining on Satoshi Radio Pool (if you want to see pool stats)
+- Mining on Solo CK Pool (if you want to see pool stats)
 
 ### Software
 - Home Assistant Core 2023.8.0 or newer
@@ -104,7 +104,7 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 
 ## Support
 - For dashboard issues: Open an issue in this repository
-- For pool-related questions: [Satoshi Radio Pool](https://pool.satoshiradio.nl)
+- For pool-related questions: [EU Solo CK Pool](https://eusolo.ckpool.org/)
 
 ## License
 [MIT](./LICENSE)
@@ -114,6 +114,6 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 - Satoshi Radio Pool Community - For providing an excellent mining pool and the first draft of the dashboard
 - Home Assistant Community - For the platform and support
 - Bart Mol (https://x.com/Bart_Mol) - For the initial dashboard development
-
+- Saatoshi Radio - as source for this fork (https://github.com/satoshiradio/bitaxe-HAS-dashboard)
 ---
 Made with ❤️ by the BitAxe Community
