@@ -114,6 +114,6 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 - Satoshi Radio Pool Community - For providing an excellent mining pool and the first draft of the dashboard
 - Home Assistant Community - For the platform and support
 - Bart Mol (https://x.com/Bart_Mol) - For the initial dashboard development
-- Saatoshi Radio - as source for this fork (https://github.com/satoshiradio/bitaxe-HAS-dashboard)
+- Satoshi Radio - as source for this fork (https://github.com/satoshiradio/bitaxe-HAS-dashboard)
 ---
 Made with ❤️ by the BitAxe Community
